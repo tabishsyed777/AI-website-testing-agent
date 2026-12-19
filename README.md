@@ -41,3 +41,35 @@ Open `index.html` in a browser. The site is a self-contained static page with no
 ## Deployment
 
 GitHub Actions deploys the repository to GitHub Pages on each push to `main`. The publishing source is set to **GitHub Actions** under **Settings → Pages**.
+
+---
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `AI-website-testing-agent` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 7 |
+| **Primary Languages** | HTML (1) |
+| **Tests** | None detected |
+| **CI / Workflows** | GitHub Actions |
+| **License** | Present (`LICENSE`) |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `.github/` | Directory | 1 | GitHub Actions workflows and templates |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `index.html` | File | 1 | Web application entry page |
+| `LICENSE` | File | 1 | License terms |
+| `pathfinder-homepage.png` | File | 1 | Visual asset / screenshot |
+| `pathfinder-journey.png` | File | 1 | Visual asset / screenshot |
+| `README.md` | File | 1 | Project documentation |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Local preview** | `python3 -m http.server 8000` |
