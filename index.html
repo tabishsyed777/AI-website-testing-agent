@@ -82,6 +82,41 @@
 .case-study dd:last-child,.case-study dl {margin-bottom:0}
 .demo-card .sample-tip {font-size:14px;margin:10px 0 16px}
 @media(max-width:760px){.case-study{grid-template-columns:1fr}}
+
+
+/* Product introduction and founder contact */
+.hero {background:radial-gradient(ellipse at 81% 44%,#213a2d,transparent 48%),#09110f}
+.hero .window {box-shadow:0 25px 60px -18px #000b,0 0 0 7px #e2ffe308,0 0 0 8px #c1e6bf1a}
+.hero .window .audit {padding:clamp(18px,2.1vw,32px)}
+.hero .window .check {padding-block:17px}
+.hero .window .check-copy strong {font-size:14px}
+.hero .window .check-copy small {font-size:13px;line-height:1.5;color:#bac8be}
+.hero .window .check.warn {background:#f1c3800c;border-left:2px solid #e0aa59;padding-inline:10px}
+.hero .window .audit-label,.hero .window .window-title {color:#bccdc2}
+.journey-track {margin:23px 0 15px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.journey-track div {display:flex;gap:4px;width:100%}
+.journey-track i {height:6px;flex:1;background:linear-gradient(100deg,#87cf94,#c8f676);border-radius:4px}
+.journey-track i:last-child {background:#ffbb64}
+.journey-track small {color:#b2c2b8;font:11px var(--mono)}
+.journey-track small:last-child {color:#fcc987}
+.hero .lead {max-width:44ch;font-size:18px}
+.hero .hero-note {font-size:11px;line-height:1.65;letter-spacing:.075em}
+#checkout-example {scroll-margin-top:65px}
+@media(max-width:500px){.hero .audit-top{gap:12px}.hero .score{flex:none;padding:8px}.hero .score small{display:block;margin-top:5px;line-height:1.4}.hero .audit-label{text-wrap:balance;line-height:1.45}.hero .window .check-copy small{font-size:12px}.hero .lead{font-size:16px}.hero .window .check{gap:9px;grid-template-columns:minmax(0,1fr) auto}.hero .window .check-icon{display:none}.hero .window .check.warn{padding-inline:7px}.hero .hero-actions{gap:16px}}
+#founder {
+ --contact-accent: #c2f884;
+ border-radius:20px;
+ background:linear-gradient(110deg, color-mix(in srgb,var(--contact-accent) 7%,transparent),transparent 58%),#101d26;
+ box-shadow:0 18px 55px -36px #14274247;
+}
+#founder .bio-label {color:var(--contact-accent);letter-spacing:.17em}
+#founder .bio-links {min-width:min(100%,300px)}
+#founder .bio-links a {gap:18px;line-height:1.55}
+#founder .bio-links a:hover {color:var(--contact-accent)}
+#founder .project-mail {display:inline-flex;align-items:center;gap:10px;min-height:42px;margin-top:14px;padding:8px 17px;border-radius:50px;font:600 14px/1.45 system-ui;letter-spacing:0;text-decoration:none;background:var(--contact-accent);color:#101d26}
+#founder .project-mail:hover {filter:brightness(1.1);text-decoration:underline;text-underline-offset:3px}
+#founder .project-mail:focus-visible {outline:3px solid var(--contact-accent);outline-offset:4px}
+@media(max-width:610px){#founder .bio-links a{gap:8px}}
 </style>
 </head>
 <body>
@@ -95,15 +130,15 @@
       <div>
         <div class="eyebrow">Autonomous website QA</div>
         <h1>Your next bug is hiding <em>in plain sight.</em></h1>
-        <p class="lead">Pathfinder is a prototype for testing complete customer journeys. See how a checkout can pass eight steps and still leave a shopper unable to pay.</p>
-        <div class="hero-actions"><a class="button" href="#demo">Try a sample checkout <span aria-hidden="true">↘</span></a><a class="text-link" href="#how">See how it works <span>→</span></a></div>
-        <p class="hero-note">INTERACTIVE EXAMPLE · NO LIVE SITE SCAN</p>
+        <p class="lead">Eight steps pass. One checkout error still costs you the sale. Follow a sample customer journey from the first click to a bug your team can reproduce.</p>
+        <div class="hero-actions"><a class="button" href="#demo">Try a sample checkout <span aria-hidden="true">↘</span></a><a class="text-link" href="#checkout-example">Read the finding <span>→</span></a></div>
+        <p class="hero-note">SCRIPTED PROTOTYPE · NO LIVE SITE SCAN</p>
       </div>
       <div class="window" aria-label="Preview of a website audit report">
         <div class="window-bar"><div class="dots"><i></i><i></i><i></i></div><div class="window-title">pathfinder / run-024</div><div class="live"><i></i> REPORT READY</div></div>
         <div class="audit">
           <div class="audit-top"><div><div class="audit-label">Journey report · checkout</div><h3>First-time purchase</h3><div class="audit-url">shop.example.com / checkout</div></div><div class="score"><strong>8/9</strong><small>steps passed</small></div></div>
-          <div class="progress"><span></span></div>
+          <div class="journey-track" role="img" aria-label="Checkout journey, eight steps passed, one blocked"><div><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><small>Entry</small><small>Payment blocked</small></div>
           <div class="check-list">
             <div class="check"><span class="check-icon">✓</span><div class="check-copy"><strong>Product added to cart</strong><small>Clicked “Add to bag” · 1.2s</small></div><span class="tag">Passed</span></div>
             <div class="check"><span class="check-icon">✓</span><div class="check-copy"><strong>Checkout form completed</strong><small>Entered shipping details · 2.8s</small></div><span class="tag">Passed</span></div>
@@ -122,7 +157,7 @@
         <article class="feature"><div class="feature-icon">▤</div><h3>Hand off useful evidence</h3><p>Get a clear reproduction path, browser context, and screenshots so a developer can investigate faster.</p></article>
       </div>
     </div></section>
-    <section class="case-study wrap" aria-labelledby="case-heading">
+    <section id="checkout-example" class="case-study wrap" aria-labelledby="case-heading">
 <div><div class="eyebrow">Inside a sample report</div><h2 id="case-heading">An expired code shouldn’t cost you a sale.</h2>
 <p>Imagine a customer who enters an expired discount code. They remove it and agree to pay full price. The order total updates, but the payment button stays disabled.</p>
 <p>A test that checks only whether the discount was rejected would pass. Following the shopper all the way to payment reveals the problem.</p>
@@ -154,6 +189,7 @@
   <div><span class="bio-label">About the Founder</span>
     <h2 id="founder-name">Tabish Syed</h2>
     <div class="bio-title">AI Agent Architect<br />Founder of Pathfinder</div>
+    <a class="project-mail" href="mailto:tabishsyed05@gmail.com?subject=Pathfinder%20enquiry">Discuss a test case <span aria-hidden="true">↗</span></a>
   </div>
   <div class="bio-links">
     <a href="tel:+917875012501"><b>Phone</b><span>+91 78750 12501</span></a>
