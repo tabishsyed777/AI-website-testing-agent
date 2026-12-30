@@ -24,7 +24,36 @@
     @media(max-width:900px){.hero-grid{gap:36px}.hero{padding:68px 0}.demo-grid{gap:34px}.trust-row{flex-wrap:wrap;justify-content:flex-start}.trust-title{width:100%}}
     @media(max-width:700px){.wrap{width:min(100% - 36px,540px)}.nav{height:66px}.nav-links{gap:16px}.nav-links a:not(.nav-cta){display:none}.hero{padding:56px 0 60px}.hero-grid,.demo-grid{grid-template-columns:1fr;gap:38px}.hero h1{font-size:clamp(44px,13vw,66px)}.window{transform:none}.lead{font-size:15px}.hero-note{margin-top:23px}.section{padding:72px 0}.features{grid-template-columns:1fr;gap:10px}.feature{min-height:auto;padding:20px}.feature-icon{margin-bottom:15px}.section-head{margin-bottom:30px}.steps{grid-template-columns:1fr;gap:22px}.cta{padding-bottom:72px}.cta-card{align-items:flex-start;flex-direction:column;padding:27px 24px}.cta-card h2{font-size:22px}.trust-row{gap:14px 20px}.trust-item{font-size:10px}.audit{padding:15px}.footer-row{align-items:flex-start;flex-direction:column;gap:8px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
-  </style>
+
+/* Responsive presentation and keyboard navigation */
+.hero { background:radial-gradient(ellipse at 84% 47%,#1b3228,transparent 50%),#09110f }
+.hero::before {background-image:radial-gradient(#b9ef9b42 .8px, transparent .9px);background-size:19px 19px;mask-image:linear-gradient(90deg,transparent 35%,#000);opacity:.65}
+.hero .wrap {position:relative;z-index:1}
+.hero h1 {letter-spacing:-.058em;line-height:1.045;text-wrap:balance}
+.hero h1 em {color:#c3f977}
+.hero .lead {color:#c1d0c8;max-width:42ch;line-height:1.6}
+.hero .window {background:#101d19;border:1px solid #40594e;border-radius:18px;transform:none;box-shadow:0 32px 60px -14px #020a08a6,0 0 0 7px #c1e6bf0a}
+.window-bar {background:#1b2c25}
+.window .check {border-color:#30423a}
+.hero .button {box-shadow:0 5px 24px -10px #bbf970aa;min-height:48px}
+.hero .hero-note {color:#9fb5a8;letter-spacing:.08em}
+#demo {scroll-margin-top:76px}
+@media(max-width:600px){
+ .hero {padding-block:40px}
+ .hero h1 {font-size:clamp(38px,10.6vw,55px)}
+ .hero .hero-grid {gap:32px}
+ .hero .lead {font-size:16px}
+ .hero-actions {flex-wrap:wrap}
+}
+:where(a,button,input,select,summary,textarea,[tabindex]):focus-visible {
+  outline: 3px solid #c2ff7f;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  html, body { scroll-behavior: auto !important }
+  :where(a,button,input,select,summary) { transition: none !important }
+}
+</style>
 </head>
 <body>
   <div class="topline"></div>
