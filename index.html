@@ -53,6 +53,26 @@
   html, body { scroll-behavior: auto !important }
   :where(a,button,input,select,summary) { transition: none !important }
 }
+
+/* Founder profile */
+#founder {box-sizing:border-box;max-width:1100px;width:94%;margin:clamp(36px,6vw,86px) auto;padding:clamp(20px,3vw,40px);background:#11202b;color:#f4f9ff;border:1px solid #344757;border-radius:22px;display:flex;align-items:center;gap:clamp(18px,3vw,38px);text-align:left;font:normal 16px/1.5 system-ui,sans-serif;letter-spacing:normal;scroll-margin:100px 0}
+#founder img {display:block;width:clamp(116px,12vw,158px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;box-shadow:0 0 0 4px #11202b,0 0 0 5px #344757;flex:none}
+#founder h2 {margin:7px 0 6px;color:inherit;font:700 clamp(26px,3vw,38px)/1.1 system-ui,sans-serif;letter-spacing:-.04em}
+#founder .bio-label {display:block;color:#c4f380;font:700 11px/1.4 system-ui;letter-spacing:.14em;text-transform:uppercase}
+#founder .bio-title {font-size:16px;line-height:1.5;color:inherit}
+#founder .bio-links {display:grid;min-width:0;gap:0;margin-left:auto}
+#founder .bio-links a {color:inherit;display:flex;align-items:center;justify-content:space-between;gap:18px;font:500 14px/1.4 system-ui;padding:11px 0;text-decoration:none;overflow-wrap:anywhere}
+#founder .bio-links a+a {border-top:1px solid #344757}
+#founder .bio-links b {color:#c4f380;font-size:12px}
+#founder a:hover,#founder a:focus-visible {text-decoration:underline;text-underline-offset:4px}
+@media(max-width:930px){
+ #founder {flex-wrap:wrap;justify-content:center;text-align:center}
+ #founder .bio-links {width:100%;max-width:420px;margin:auto;text-align:right}
+}
+@media(max-width:610px){
+ #founder {flex-direction:column;width:100%;padding:24px 16px;border-radius:14px}
+ #founder .bio-links a {font-size:13px;min-height:44px;gap:10px}
+}
 </style>
 </head>
 <body>
@@ -108,7 +128,19 @@
       <div class="steps"><article class="step"><h3>Set the goal</h3><p>Choose a page and describe the outcome you want to test, such as signing up or placing an order.</p></article><article class="step"><h3>Let the agent explore</h3><p>It navigates the flow, checks expected outcomes, and captures what it sees along the way.</p></article><article class="step"><h3>Review the evidence</h3><p>Inspect a concise report with steps, screenshots, and issues ready for a human to confirm.</p></article></div>
     </div></section>
     <section class="cta"><div class="wrap"><div class="cta-card"><div><h2>Make every user journey feel effortless.</h2><p>A project concept by Tabish Syed · AI Website Testing Agent</p></div><a class="button" href="#demo">Try the sample report <span aria-hidden="true">↗</span></a></div></div></section>
-  </main>
+  <section id="founder" aria-labelledby="founder-name">
+  <img src="founder.jpg" width="158" height="158" loading="lazy" alt="Tabish Syed" />
+  <div><span class="bio-label">About the Founder</span>
+    <h2 id="founder-name">Tabish Syed</h2>
+    <div class="bio-title">AI Agent Architect<br />Founder of Pathfinder</div>
+  </div>
+  <div class="bio-links">
+    <a href="tel:+917875012501"><b>Phone</b><span>+91 78750 12501</span></a>
+    <a href="mailto:tabishsyed05@gmail.com"><b>Email</b><span>tabishsyed05@gmail.com</span></a>
+    <a href="https://www.linkedin.com/in/tabish-syed-52970325b/" target="_blank" rel="noopener noreferrer"><b>LinkedIn</b><span>tabish-syed-52970325b ↗</span></a>
+  </div>
+</section>
+</main>
   <footer><div class="wrap footer-row"><span class="footer-brand">pathfinder. <span style="color:var(--lime)">/</span> AI Website Testing Agent</span><span>PROJECT CONCEPT · TABISH SYED · 2026</span><a href="https://github.com/tabishsyed777/AI-website-testing-agent" target="_blank" rel="noopener">View source ↗</a></div></footer>
   <script>
     const runButton=document.getElementById('run-test');
